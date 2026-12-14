@@ -2,9 +2,6 @@
 
 I build LLM-powered applications (RAG systems, document AI and multi-agent workflows) with Python, LangGraph, AWS and Azure, for healthcare and insurance teams that need AI they can trust.
 
-- Learning: LLM evaluation and inference optimization
-- Open to: AI / ML Engineer roles
-
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?logo=langgraph&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
